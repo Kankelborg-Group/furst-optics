@@ -54,7 +54,7 @@ templates_path = ['_templates']
 # List of patterns, relative to source directory, that match files and
 # This pattern also affects html_static_path and html_extra_path.
 # directories to ignore when looking for source files.
-exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
+exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store', '**.ipynb_checkpoints', 'jupyter_execute']
 
 # -- Options for HTML output -------------------------------------------------
 
@@ -103,11 +103,11 @@ favicons = [
 # https://github.com/readthedocs/readthedocs.org/issues/2569
 master_doc = 'index'
 
+nbsphinx_execute = 'always'
+
 bibtex_bibfiles = ['refs.bib']
 bibtex_default_style = 'plain'
 bibtex_reference_style = 'author_year'
-
-nbsphinx_execute = 'always'
 
 intersphinx_mapping = {
     'python': ('https://docs.python.org/3', None),
@@ -117,4 +117,5 @@ intersphinx_mapping = {
     'sunpy': ('https://docs.sunpy.org/en/stable/', None),
     'named_arrays': ('https://named-arrays.readthedocs.io/en/stable/', None),
     'optika': ('https://optika.readthedocs.io/en/stable/', None),
+    'msfc_ccd': ('https://msfc-ccd.readthedocs.io/en/stable/', None),
 }

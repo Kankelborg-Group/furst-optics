@@ -8,7 +8,10 @@ from . import sources
 from . import apertures
 from . import feed_optics
 from . import gratings
-from . import detectors
+from . import sensors
+from . import cameras
+from . import filters
+from . import instruments
 
 __all__ = [
     "typevars",
@@ -17,5 +20,8 @@ __all__ = [
     "apertures",
     "feed_optics",
     "gratings",
-    "detectors",
+    "sensors",
+    "cameras",
+    "filters",
+    "instruments",
 ]
