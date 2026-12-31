@@ -25,7 +25,7 @@ Reports
 =======
 
 .. toctree::
-    :maxdepth: 2
+    :maxdepth: 1
 
     reports/design
     reports/atmospheric-transmission
