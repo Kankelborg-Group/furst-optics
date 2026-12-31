@@ -28,6 +28,7 @@ Reports
     :maxdepth: 2
 
     reports/design
+    reports/atmospheric-transmission
 
 Citation
 ========
