@@ -89,6 +89,11 @@ html_theme_options = {
     "analytics": {
         "google_analytics_id": "G-X817NDXEC0"
     },
+    # Put the links to the pages in one dropdown in the header.
+    # Side by side, their long titles wrap the header onto two rows in a
+    # laptop-sized window.
+    "header_links_before_dropdown": 0,
+    "header_dropdown_text": "Contents",
 }
 
 favicons = [

@@ -25,10 +25,11 @@ Reports
 =======
 
 .. toctree::
-    :maxdepth: 2
+    :maxdepth: 1
 
     reports/design
     reports/flat-field-led
+    reports/atmospheric-transmission
 
 Citation
 ========
