@@ -28,6 +28,7 @@ Reports
     :maxdepth: 1
 
     reports/design
+    reports/flat-field-led
     reports/atmospheric-transmission
 
 Citation
