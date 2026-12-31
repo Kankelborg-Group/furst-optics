@@ -21,6 +21,46 @@ This package is published to PyPI and can be installed using pip:
 
     pip install furst-optics
 
+Reports
+=======
+
+.. toctree::
+    :maxdepth: 2
+
+    reports/design
+    reports/atmospheric-transmission
+
+Citation
+========
+
+If you use :mod:`furst` in your research, please cite it.
+The citation metadata is kept in
+`CITATION.cff <https://github.com/Kankelborg-Group/furst-optics/blob/main/CITATION.cff>`_,
+which the "Cite this repository" button on the
+`GitHub page <https://github.com/Kankelborg-Group/furst-optics>`_
+can export as BibTeX or APA.
+
+Every release of :mod:`furst` is archived on Zenodo with its own DOI.
+The concept DOI,
+`10.5281/zenodo.23116748 <https://doi.org/10.5281/zenodo.23116748>`_,
+always resolves to the latest version,
+and the Zenodo page lists the DOI of every version.
+Please include the version of :mod:`furst` that you used,
+which is given by ``importlib.metadata.version("furst-optics")``.
+The BibTeX entry below uses the concept DOI.
+To cite a specific version instead,
+replace ``doi`` with the DOI of that version.
+
+.. code-block:: bibtex
+
+    @software{furst-optics,
+      author = {Smart, Roy T. and Kankelborg, Charles C.},
+      title = {furst-optics},
+      version = {X.Y.Z},
+      doi = {10.5281/zenodo.23116748},
+      url = {https://github.com/Kankelborg-Group/furst-optics},
+    }
+
 API Reference
 =============
 
@@ -30,20 +70,6 @@ API Reference
     :recursive:
 
     furst
-
-
-Reports
-=======
-
-Jupyter notebook investigations which inform the design and operation of the
-instrument.
-
-.. toctree::
-    :maxdepth: 1
-
-    reports/atmospheric-transmission
-
-|
 
 
 Bibliography

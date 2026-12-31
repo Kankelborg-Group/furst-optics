@@ -9,14 +9,17 @@ authors = [
 ]
 description = "A model of the optical design for the Full-sun Ultraviolet Rocket Spectrometer (FURST)."
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
 classifiers = [
     "Programming Language :: Python :: 3",
 ]
 dependencies = [
     "astropy",
     "sunpy",
-    "msfc-ccd~=1.0",
+    "msfc-ccd>=1.1.1,<2",
+    "optika~=3.0",
 ]
 dynamic = ["version"]
 
